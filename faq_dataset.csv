@@ -1,0 +1,51 @@
+Question,Answer
+What is a PLC?,A Programmable Logic Controller (PLC) is an industrial digital computer adapted for manufacturing processes.
+How do I connect a Boseng PLC?,Connect the Boseng PLC using its RS485 or Ethernet port depending on your network architecture.
+What voltage does a standard industrial relay use?,Standard industrial relays typically operate on 24V DC.
+Can a PLC directly control high-power loads?,"No, PLCs use relays or contactors to switch high-power loads to avoid frying the internal circuits."
+How do I wire an 8-channel relay module?,"Connect the VCC and GND to a power supply, and wire the IN pins to your controller's digital outputs."
+What is the scan time of a PLC?,"Scan time is the time it takes for the PLC to read inputs, execute the program, and update outputs."
+How do I troubleshoot a red fault light on my PLC?,Check the diagnostic buffer in the programming software; it usually indicates a hardware or logic fault.
+What is ladder logic?,Ladder logic is a programming language that represents a program by a graphical diagram based on relay circuits.
+Can I connect a PLC to a local network?,"Yes, modern PLCs have Ethernet ports to connect to local IT networks."
+How do I reset a PLC to factory settings?,You can usually perform a factory reset via the programming software or a physical hardware switch sequence.
+What is an edge device?,An edge device processes data closer to where it is generated rather than sending it to a centralized cloud.
+How do I power a Raspberry Pi 4 for industrial use?,"Use a high-quality 5V 3A USB-C power supply, or a DIN-rail industrial power supply with a step-down converter."
+Can a Raspberry Pi run machine learning models?,"Yes, using frameworks like TensorFlow Lite, a Raspberry Pi can run lightweight AI models for real-time inference."
+How do I install minimalmodbus on a Raspberry Pi?,Run 'pip install minimalmodbus' in your terminal.
+What is the operating temperature of a Raspberry Pi 4?,"The Pi 4 can safely operate between 0°C and 50°C, but active cooling is recommended under heavy loads."
+How do I run Docker containers on Raspberry Pi?,"Install Docker engine via the official script, then use 'docker run' to deploy your containerized applications."
+Can I use a Raspberry Pi for 24/7 load management?,"Yes, but ensure you use a high-endurance SD card or boot from an SSD to prevent read/write failures."
+What is the best OS for Raspberry Pi edge computing?,Raspberry Pi OS Lite (64-bit) is highly recommended for headless edge computing tasks.
+How do I fix a Raspberry Pi under-voltage warning?,Replace the power supply with a reliable 15W+ adapter and use a thicker gauge USB-C cable.
+How do I connect a PZEM sensor to a Pi?,"Connect the PZEM's TX/RX pins to a USB-to-TTL adapter, then plug it into the Raspberry Pi."
+What is the Modbus protocol?,Modbus is a serial communication protocol used for transmitting information over serial lines between electronic devices.
+What is the difference between Modbus RTU and TCP?,"Modbus RTU uses serial communication (RS485/RS232), while Modbus TCP transmits data over Ethernet networks."
+How do I read holding registers in Modbus?,Use function code 03 to read the contents of contiguous block of holding registers.
+What is a Modbus slave ID?,A slave ID is a unique address (1-247) assigned to each device on a Modbus RTU network.
+How do I fix a Modbus timeout error?,"Check wiring polarity (A/B lines), verify the baud rate, and ensure termination resistors are in place."
+What baud rate should I use for Modbus RTU?,9600 or 19200 bps are the most common baud rates for industrial Modbus RTU networks.
+Can I use Python to communicate via Modbus?,"Yes, libraries like minimalmodbus or pymodbus are excellent for Python-based Modbus communication."
+What is a parity bit in Modbus?,A parity bit is used for error checking to ensure data hasn't been corrupted during transmission.
+How do I write to a Modbus coil?,"Use function code 05 to write a single coil, or function code 15 for multiple coils."
+What cable is used for RS485 Modbus?,Use a shielded twisted pair cable specifically rated for RS485 communication.
+What is a load management system?,It is a system designed to balance the supply of electricity on the network with the electrical load by regulating consumption.
+How can AI predict power outages?,"AI can analyze historical consumption data, weather patterns, and grid health to forecast when demand will exceed supply."
+What is Q-learning used for in energy management?,Q-learning is a reinforcement learning algorithm that can learn optimal load switching strategies through trial and error.
+Can Random Forest predict hourly power consumption?,"Yes, Random Forest regression is highly effective at forecasting hourly consumption based on time and environmental features."
+What is fuzzy logic in automation?,"Fuzzy logic maps input values to degrees of truth, allowing control systems to make nuanced decisions rather than strict binary ones."
+How do I optimize load shedding using historical data?,Train an ML model on historical hourly consumption data to identify peak times and automatically trigger relays before overloads occur.
+What is the benefit of a two-layer IoT architecture?,A two-layer architecture separates low-level control (PLC) from high-level decision making and AI inference (Edge/Cloud).
+How frequently should a load management system poll data?,"For real-time load management, polling every 1 to 5 seconds is standard, though AI models may aggregate this into hourly data."
+What is an energy threshold?,"An energy threshold is a predefined power limit that, when exceeded, triggers automated load shedding protocols."
+How do I handle missing sensor data in ML training?,Use interpolation techniques or forward-fill methods in Pandas to replace missing sensor readings before training.
+How do I configure a Huawei EG8145V5 router?,"Access the default gateway IP in your browser, log in with admin credentials, and navigate to the WAN configuration tab."
+What does a solid blue PON light mean?,"On a Huawei router, a solid blue PON light indicates a successful, stable fiber optic connection to the ISP."
+What is a Dynamic IP connection?,A Dynamic IP connection means your ISP automatically assigns your router an IP address via DHCP.
+How do I set up port forwarding for an edge device?,"Log into your router, find the NAT/Port Forwarding section, and route the desired external port to your device's internal IP."
+What is the difference between Dynamic IP and PPPoE?,"Dynamic IP uses DHCP for automatic assignment, whereas PPPoE requires a username and password to authenticate the connection."
+How do I secure an industrial IoT network?,"Change default passwords, disable unused ports, implement a firewall, and use VPNs for remote access."
+What is n8n used for?,"n8n is a workflow automation tool that can connect different APIs and services, useful for triggering alerts."
+How can I automate WhatsApp alerts for system faults?,You can use n8n or Python with the Twilio API to send automated WhatsApp messages when a system fault is detected.
+Why is my router dropping connection?,"Check for physical cable damage, verify ISP stability, or check if the connection type (e.g., Dynamic IP) needs a DHCP lease renewal."
+How do I check the IP address of my headless Pi?,"Check your router's connected devices list, or use a network scanning tool like 'nmap' or 'arp -a'."
